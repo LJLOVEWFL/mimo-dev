@@ -1,0 +1,25 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "mimo-dev"
+version = "0.1.0"
+description = "AI-powered coding assistant CLI built on Xiaomi MiMo API"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "LJLOVEWFL" }]
+keywords = ["ai", "coding-assistant", "mimo", "xiaomi", "cli", "developer-tools"]
+
+dependencies = [
+    "httpx>=0.27,<1",
+    "python-dotenv>=1.0,<2",
+]
+
+[project.scripts]
+mimo-dev = "mimo_dev.cli:main"
+
+[tool.ruff]
+target-version = "py310"
+line-length = 100
